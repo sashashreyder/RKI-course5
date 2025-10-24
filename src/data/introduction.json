@@ -1,0 +1,76 @@
+{
+    "title": "Свободное время и увлечения / Free Time and Hobbies",
+    "categories": [
+      {
+        "name": "Nouns",
+        "items": [
+          { "word": "готовка", "ipa": "[ga-TOF-ka]", "meaning": "cooking (f.)", "example": "—" },
+          { "word": "игра", "ipa": "[ee-GRA]", "meaning": "game (f.)", "example": "игры" },
+          { "word": "кино", "ipa": "[kee-NO]", "meaning": "cinema (n.)", "example": "—" },
+          { "word": "концерт", "ipa": "[kan-TSERT]", "meaning": "concert (m.)", "example": "концерты" },
+          { "word": "музей", "ipa": "[moo-ZYEY]", "meaning": "museum (m.)", "example": "музеи" },
+          { "word": "музыка", "ipa": "[MOO-zee-ka]", "meaning": "music (f.)", "example": "—" },
+          { "word": "отпуск", "ipa": "[OT-pusk]", "meaning": "vacation (m.)", "example": "отпуска" },
+          { "word": "пикник", "ipa": "[peek-NEEK]", "meaning": "picnic (m.)", "example": "пикники" },
+          { "word": "плавание", "ipa": "[PLA-va-nee-ye]", "meaning": "swimming (n.)", "example": "—" },
+          { "word": "прогулка", "ipa": "[pra-GOOL-ka]", "meaning": "walk (f.)", "example": "прогулки" },
+          { "word": "ресторан", "ipa": "[res-ta-RAN]", "meaning": "restaurant (m.)", "example": "рестораны" },
+          { "word": "рисование", "ipa": "[ree-sa-VA-nee-ye]", "meaning": "drawing (n.)", "example": "—" },
+          { "word": "спектакль", "ipa": "[spek-TAKL’]", "meaning": "play (theatre) (m.)", "example": "спектакли" },
+          { "word": "спорт", "ipa": "[sport]", "meaning": "sport (m.)", "example": "—" },
+          { "word": "танец", "ipa": "[TA-nyets]", "meaning": "dance (m.)", "example": "танцы" },
+          { "word": "театр", "ipa": "[tee-AH-tr]", "meaning": "theater (m.)", "example": "театры" },
+          { "word": "телевизор", "ipa": "[te-lee-VEE-zar]", "meaning": "television (m.)", "example": "телевизоры" },
+          { "word": "фильм", "ipa": "[fyl’m]", "meaning": "movie (m.)", "example": "фильмы" },
+          { "word": "фотография", "ipa": "[fa-ta-gra-FEE-ya]", "meaning": "photography (f.)", "example": "фотографии" },
+          { "word": "хобби", "ipa": "[KHO-bbee]", "meaning": "hobby (n.)", "example": "хобби" }
+        ]
+      },
+      {
+        "name": "Verbs",
+        "items": [
+          { "word": "бездельничать", "ipa": "[beez-DYEL’-nee-chat’]", "meaning": "to laze around", "example": "Он бездельничает всё утро." },
+          { "word": "болтать", "ipa": "[bal-TAHT’]", "meaning": "to chat", "example": "Она болтает с подругой." },
+          { "word": "заниматься", "ipa": "[za-nee-MAHT-sya]", "meaning": "to do, to be engaged in", "example": "Он занимается спортом." },
+          { "word": "интересоваться", "ipa": "[een-tee-rye-SO-vaht-sya]", "meaning": "to be interested in", "example": "Он интересуется историей." },
+          { "word": "изучать", "ipa": "[ee-zoo-CHAT’]", "meaning": "to study", "example": "Она изучает иностранные языки." },
+          { "word": "нравиться", "ipa": "[NRA-veet-sya]", "meaning": "to be liked", "example": "Ему нравится музыка." },
+          { "word": "петь", "ipa": "[pyet’]", "meaning": "to sing", "example": "Она поёт в хоре." },
+          { "word": "плавать", "ipa": "[PLAH-vat’]", "meaning": "to swim", "example": "Он плавает в бассейне." },
+          { "word": "посещать", "ipa": "[pa-see-SCHAT’]", "meaning": "to visit", "example": "Они посещают музей." },
+          { "word": "путешествовать", "ipa": "[poo-te-SHEST-va-vat’]", "meaning": "to travel", "example": "Он путешествует по миру." },
+          { "word": "рисовать", "ipa": "[ree-sa-VAT’]", "meaning": "to draw", "example": "Ребёнок рисует картину." },
+          { "word": "рыбачить", "ipa": "[ry-BA-cheet’]", "meaning": "to fish", "example": "Дедушка рыбачит на озере." },
+          { "word": "собирать", "ipa": "[sa-be-RAT’]", "meaning": "to collect", "example": "Он собирает марки." },
+          { "word": "сочинять", "ipa": "[sa-chee-NYAT’]", "meaning": "to compose", "example": "Она сочиняет стихи." },
+          { "word": "танцевать", "ipa": "[tan-tse-VAT’]", "meaning": "to dance", "example": "Они танцуют на вечеринке." },
+          { "word": "тренироваться", "ipa": "[tren-ee-RO-vaht-sya]", "meaning": "to train", "example": "Она тренируется каждый день." },
+          { "word": "увлекаться", "ipa": "[oo-vlee-KAHT-sya]", "meaning": "to be keen on, to hobby", "example": "Он увлекается фотографией." },
+          { "word": "фотографировать", "ipa": "[fa-ta-gra-FEE-ra-vat’]", "meaning": "to take photos", "example": "Он фотографирует природу." },
+          { "word": "ходить", "ipa": "[kha-DEET’]", "meaning": "to go (on foot)", "example": "Он ходит в кино." },
+          { "word": "шить", "ipa": "[sheet’]", "meaning": "to sew", "example": "Она шьёт одежду." }
+        ]
+      },
+      {
+        "name": "Phrases",
+        "items": [
+          { "word": "бить баклуши", "ipa": "[beet’ ba-KLOO-shee]", "meaning": "to be idle (to fool around)", "example": "—" },
+          { "word": "делать охотно", "ipa": "[DYEH-luht’ a-KHOT-na]", "meaning": "to do willingly", "example": "—" },
+          { "word": "заниматься борьбой / йогой / вязанием", "ipa": "[za-nee-MAHT-sya bar’-BOY / YO-ga / vya-ZA-nee-em]", "meaning": "to do wrestling / yoga / knitting", "example": "—" },
+          { "word": "играть в шахматы / шашки / футбол / баскетбол / волейбол / хоккей", "ipa": "[ee-GRAT v shahk-MA-ty / SHASH-ky / foot-BOL / bas-ket-BOL / va-ley-BOL / kha-KEY]", "meaning": "to play chess / checkers / football / basketball / volleyball / hockey", "example": "—" },
+          { "word": "играть на гитаре / скрипке / пианино", "ipa": "[ee-GRAT na gee-TA-rye / SKREEP-kye / pee-a-NEE-na]", "meaning": "to play the guitar / violin / piano", "example": "—" },
+          { "word": "кататься на велосипеде / коньках", "ipa": "[ka-TAHT-sya na ve-lo-see-PYE-dye / kan’-KAHKH]", "meaning": "to ride a bicycle / to skate", "example": "—" },
+          { "word": "посещать цирк / зоопарк", "ipa": "[pa-see-SCHAT’ TSIRK / za-a-PARK]", "meaning": "to visit the circus / zoo", "example": "—" },
+          { "word": "проводить время с удовольствием", "ipa": "[pra-va-DEET’ VRYE-mya s oo-DO-vol’-stve-em]", "meaning": "to spend time with pleasure", "example": "—" },
+          { "word": "расширять кругозор", "ipa": "[rashy-RYAT’ kroo-ga-ZOR]", "meaning": "to broaden one's horizons", "example": "—" },
+          { "word": "совершать путешествие", "ipa": "[sa-ver-SHAT’ poo-te-SHEST-vee-ye]", "meaning": "to take a trip", "example": "—" },
+          { "word": "устраивать вечеринку", "ipa": "[oo-STRA-ee-vat’ vye-che-RIN-koo]", "meaning": "to throw a party", "example": "—" },
+          { "word": "убивать время", "ipa": "[oo-bee-VAT’ VRYE-mya]", "meaning": "to kill time", "example": "—" },
+          { "word": "ходить в поход / на рыбалку", "ipa": "[kha-DEET’ v pa-KHOT / na ry-BAL-koo]", "meaning": "to go hiking / fishing", "example": "—" },
+          { "word": "заниматься самообразованием", "ipa": "[za-nee-MAHT-sya sa-ma-ab-ra-zo-VA-nee-em]", "meaning": "to self-educate", "example": "—" },
+          { "word": "выращивать растения", "ipa": "[VY-rah-shee-vat’ ra-STEE-ne-ya]", "meaning": "to grow plants", "example": "—" }
+        ]
+      }
+    ]
+  }
+  
